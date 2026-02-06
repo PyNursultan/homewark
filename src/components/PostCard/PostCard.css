@@ -1,0 +1,24 @@
+﻿.post-card {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  padding: 16px;
+  border-radius: 6px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.post-card__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.post-card__body {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #444;
+}
